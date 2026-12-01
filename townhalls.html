@@ -3,126 +3,127 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AI and the Academical Village Townhalls — UVA</title>
-<meta name="description" content="Open forums on the use of AI in teaching, research, and academic life at the University of Virginia.">
+<title>AI and the Academical Village Town Halls — AI @ UVA</title>
+<meta name="description" content="An open forum series on the hard questions AI raises for teaching, research, and academic life at UVA.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&family=Libre+Franklin:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
   :root {
-    --uva-blue: #232D4B; --uva-orange: #E57200; --uva-orange-25: #F9DCBF; --uva-blue-25: #C8CBD2;
-    --bg: #ffffff; --ink: #1a1f33; --muted: #5b6070; --rule: #dfe2e8; --band: #f3f4f7;
-    --rail-bg: #232D4B; --rail-ink: #ffffff; --rail-muted: #C8CBD2; --rail-hover: rgba(255,255,255,.08); --rail-active: rgba(255,255,255,.12);
-    --th-bg: #232D4B; --th-ink: #ffffff; --link: #232D4B; --heading: #232D4B; --mark: #F9DCBF;
+    --blue: #232D4B; --blue2: #284374; --orange: #E57200; --sky: #cfe2f2; --sky-soft: #e8f1fa;
+    --bg: #ffffff; --ink: #1a1f2e; --muted: #5b6070; --rule: #e1e4ea; --band: #f4f6f9;
+    --serif: 'Libre Caslon Text', Georgia, 'Times New Roman', serif;
+    --sans: 'Libre Franklin', Helvetica, Arial, sans-serif;
   }
   @media (prefers-color-scheme: dark) {
     :root:not([data-theme="light"]) {
       --bg: #12151f; --ink: #e7e9ef; --muted: #a3a8b8; --rule: #2c3244; --band: #191d2a;
-      --rail-bg: #0d101a; --rail-ink: #f0f2f7; --rail-muted: #8e94a8; --rail-hover: rgba(255,255,255,.06); --rail-active: rgba(255,255,255,.1);
-      --th-bg: #2b3555; --th-ink: #ffffff; --link: #9fb3ff; --heading: #c9d3ff; --mark: #5a3a12;
+      --blue: #c9d3ff; --blue2: #9fb3ff; --sky: #24364d; --sky-soft: #16202e;
     }
   }
   :root[data-theme="dark"] {
     --bg: #12151f; --ink: #e7e9ef; --muted: #a3a8b8; --rule: #2c3244; --band: #191d2a;
-    --rail-bg: #0d101a; --rail-ink: #f0f2f7; --rail-muted: #8e94a8; --rail-hover: rgba(255,255,255,.06); --rail-active: rgba(255,255,255,.1);
-    --th-bg: #2b3555; --th-ink: #ffffff; --link: #9fb3ff; --heading: #c9d3ff; --mark: #5a3a12;
+    --blue: #c9d3ff; --blue2: #9fb3ff; --sky: #24364d; --sky-soft: #16202e;
   }
   * { box-sizing: border-box; }
-  html { font-size: 17px; scroll-behavior: smooth; }
-  body { margin: 0; font-family: 'Libre Franklin', Helvetica, Arial, sans-serif; color: var(--ink); background: var(--bg); line-height: 1.55; }
-  a { color: var(--link); }
-  .frame { display: grid; grid-template-columns: 272px 1fr; min-height: 100vh; }
-  .rail { background: var(--rail-bg); color: var(--rail-ink); padding: 1.75rem 1.25rem; position: sticky; top: 0; height: 100vh; overflow-y: auto; }
-  .rail .kicker { font-size: .72rem; letter-spacing: .08em; text-transform: uppercase; color: var(--rail-muted); margin: 0 0 .4rem; }
-  .rail h1 { font-size: 1.15rem; font-weight: 800; line-height: 1.25; margin: 0 0 .35rem; }
-  .rail .meta { font-size: .78rem; color: var(--rail-muted); margin-bottom: 1.5rem; }
-  .rail nav { display: flex; flex-direction: column; gap: .1rem; }
-  .rail nav a { display: block; padding: .5rem .7rem; border-radius: 4px; font-size: .93rem; font-weight: 600; color: var(--rail-ink); text-decoration: none; border-left: 3px solid transparent; }
-  .rail nav a:hover { background: var(--rail-hover); }
-  .rail nav a:focus-visible { outline: 2px solid var(--uva-orange); outline-offset: 2px; }
-  .rail nav a.current { border-left-color: var(--uva-orange); background: var(--rail-active); }
-  .rail nav .group { font-size: .72rem; letter-spacing: .08em; text-transform: uppercase; color: var(--rail-muted); margin: 1rem 0 .25rem .75rem; }
-  .rail nav .group:first-child { margin-top: .4rem; }
-  main { padding: 2.25rem 3rem 5rem; max-width: 920px; }
-  main h2 { font-size: 1.55rem; font-weight: 800; color: var(--heading); margin: 2.4rem 0 .7rem; line-height: 1.2; scroll-margin-top: 1rem; }
-  main section:first-of-type h2 { margin-top: 0; }
-  main h3 { font-size: 1.08rem; font-weight: 700; color: var(--heading); margin: 1.5rem 0 .4rem; }
-  main p { max-width: 70ch; }
-  main table { border-collapse: collapse; width: 100%; margin: .8rem 0 1.4rem; font-size: .92rem; }
-  main th { text-align: left; background: var(--th-bg); color: var(--th-ink); padding: .55rem .65rem; font-weight: 600; vertical-align: top; }
-  main td { padding: .55rem .65rem; border-bottom: 1px solid var(--rule); vertical-align: top; }
-  main tr:nth-child(even) td { background: var(--band); }
-  main td .day { font-weight: 700; color: var(--heading); white-space: nowrap; }
-  .table-wrap { overflow-x: auto; }
-  .lede { font-size: 1.08rem; line-height: 1.6; max-width: 68ch; margin: 0 0 1.4rem; }
-  .note { border-left: 3px solid var(--uva-orange); background: var(--band); padding: .6rem .9rem; margin: 0 0 1.2rem; font-size: .95rem; max-width: 70ch; }
+  html { font-size: 18px; scroll-behavior: smooth; }
+  body { margin: 0; font-family: var(--sans); color: var(--ink); background: var(--bg); line-height: 1.6; }
+  a { color: var(--blue2); }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 1.5rem; }
+  .uvabar { background: var(--blue); color: #fff; }
+  .uvabar .wrap { display: flex; align-items: center; gap: .6rem; height: 54px; }
+  .uvabar .rotunda { width: 26px; height: 26px; flex: none; }
+  .uvabar .uva { font-family: var(--serif); font-size: 1.02rem; }
+  .uvabar .uva b { font-weight: 700; } .uvabar .uva i { font-style: italic; font-weight: 400; }
+  .sitebar { border-bottom: 1px solid var(--rule); }
+  .sitebar .wrap { display: flex; align-items: center; height: 68px; gap: 1.4rem; }
+  .sitebar .brand { font-weight: 800; font-size: 1.4rem; color: var(--blue); text-decoration: none; }
+  .sitebar .back { margin-left: auto; font-weight: 600; font-size: .95rem; }
+  .hero { position: relative; background: var(--blue); color: #fff; overflow: hidden; }
+  .hero::after { content: ""; position: absolute; top: 0; right: 0; bottom: 0; width: 46%;
+    background: linear-gradient(135deg, var(--blue2) 0%, #35507f 60%, #4a6aa5 100%);
+    clip-path: polygon(38% 0, 100% 0, 100% 100%, 0 100%); opacity: .55; }
+  .hero .wrap { position: relative; z-index: 1; padding: 3.2rem 1.5rem 3.4rem; }
+  .eyebrow { text-transform: uppercase; letter-spacing: .14em; font-size: .78rem; font-weight: 600; color: var(--sky); margin: 0 0 .7rem; }
+  .hero h1 { font-family: var(--serif); font-weight: 400; font-size: clamp(2.3rem, 5.2vw, 3.4rem); line-height: 1.06; margin: 0 0 .5rem; color: #fff; letter-spacing: -.01em; }
+  .hero .tag { font-size: 1.12rem; color: #e7edf5; margin: 0; max-width: 46ch; }
+  section { padding: 3rem 0; border-bottom: 1px solid var(--rule); }
+  section:last-of-type { border-bottom: 0; }
+  h2 { font-family: var(--serif); font-weight: 400; font-size: clamp(1.9rem, 4vw, 2.5rem); color: var(--blue); margin: 0 0 1rem; line-height: 1.1; }
+  .section-eyebrow { text-transform: uppercase; letter-spacing: .14em; font-size: .76rem; font-weight: 600; color: var(--orange); margin: 0 0 .5rem; }
+  p { max-width: 68ch; }
+  .lede { font-size: 1.12rem; max-width: 60ch; }
+  .note { border-left: 4px solid var(--orange); background: var(--band); padding: .7rem 1rem; margin: 0 0 1.4rem; font-size: .98rem; max-width: 66ch; }
   .tbd { color: var(--muted); font-style: italic; }
-  .cta { display: inline-block; margin: .4rem 0; padding: .7rem 1.4rem; border-radius: 5px; background: var(--uva-orange); color: #fff; font-weight: 700; text-decoration: none; }
-  .cta:hover { background: #c96200; }
-  .cta:focus-visible { outline: 2px solid var(--uva-blue); outline-offset: 2px; }
-  .back { border-top: 1px solid var(--rule); margin-top: 2.5rem; padding-top: 1.4rem; }
-  .back a { font-weight: 700; }
-  @media (max-width: 820px) {
-    .frame { grid-template-columns: 1fr; }
-    .rail { position: static; height: auto; padding: 1.1rem 1rem; }
-    .rail nav { flex-direction: row; overflow-x: auto; gap: .3rem; padding-bottom: .25rem; }
-    .rail nav .group { display: none; }
-    .rail nav a { white-space: nowrap; border-left: 0; border-bottom: 3px solid transparent; }
-    .rail nav a.current { border-bottom-color: var(--uva-orange); }
-    main { padding: 1.4rem 1.1rem 4rem; }
-    html { font-size: 16px; }
-  }
+  .table-wrap { overflow-x: auto; margin-top: 1.2rem; }
+  table { border-collapse: collapse; width: 100%; font-size: .96rem; }
+  thead th { text-align: left; background: var(--blue); color: #fff; padding: .7rem .8rem; font-weight: 600; vertical-align: top; }
+  td { padding: .7rem .8rem; border-bottom: 1px solid var(--rule); vertical-align: top; }
+  tbody tr:nth-child(even) td { background: var(--band); }
+  td .day { font-weight: 700; color: var(--blue); white-space: nowrap; }
+  .btn { display: inline-block; font-weight: 600; font-size: 1.02rem; text-decoration: none; border-radius: 30px; padding: .7rem 1.9rem; }
+  .btn-primary { background: var(--orange); color: #fff; } .btn-primary:hover { background: #c96200; }
+  .btn:focus-visible { outline: 3px solid var(--orange); outline-offset: 3px; }
+  footer { background: var(--blue); color: #c8cdd9; font-size: .88rem; padding: 2rem 0; }
+  footer a { color: #fff; }
+  @media (max-width: 680px) { html { font-size: 17px; } .hero::after { width: 60%; opacity: .4; } .sitebar .wrap { gap: .8rem; } }
 </style>
 </head>
 <body>
-<div class="frame">
-  <aside class="rail">
-    <p class="kicker">University of Virginia</p>
-    <h1>AI and the Academical Village</h1>
-    <div class="meta">Townhalls</div>
-    <nav aria-label="On this page">
-      <div class="group">On this page</div>
-      <a href="#about" class="current">About the townhalls</a>
-      <a href="#schedule">Upcoming sessions</a>
-      <a href="#join">How to join</a>
-      <div class="group">Start here</div>
-      <a href="january.html">Five Days in January</a>
-    </nav>
-  </aside>
+  <div class="uvabar"><div class="wrap">
+    <svg class="rotunda" viewBox="0 0 24 24" aria-hidden="true" fill="#E57200"><path d="M12 2L3 7v1h18V7L12 2zm-7 8v7H4v2h16v-2h-1v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z"/></svg>
+    <span class="uva"><b>UNIVERSITY</b> <i>of</i> <b>VIRGINIA</b></span>
+  </div></div>
+  <div class="sitebar"><div class="wrap"><a class="brand" href="january.html">AI @ UVA</a><a class="back" href="january.html">← Five Days in January</a></div></div>
+
+  <header class="hero">
+    <div class="wrap">
+      <p class="eyebrow">Engage in Conversations About AI at UVA</p>
+      <h1>AI and the Academical Village Town Halls</h1>
+      <p class="tag">Come with a question. Leave part of the conversation.</p>
+    </div>
+  </header>
 
   <main>
     <section id="about">
-      <h2>AI and the Academical Village Townhalls</h2>
-      <p class="lede">Open forums for the UVA community to talk through what AI means for teaching, research, and academic life—what it changes, what it should not, and how we decide together.</p>
-      <p>The townhalls are open to faculty on every pathway, including informed non-use. Come with a question, a concern, or an example from your own work.</p>
+      <div class="wrap">
+        <p class="section-eyebrow">About the series</p>
+        <h2>A Community Conversation</h2>
+        <p class="lede">The AI Town Hall series explores the hard questions AI raises—from ethics and bias to privacy, accountability, and human judgment—helping the UVA community engage with AI thoughtfully and responsibly.</p>
+        <p>The Town Halls are open to faculty on every pathway, including Informed Non-Use. Come with a question, a concern, or an example from your own work.</p>
+      </div>
     </section>
 
     <section id="schedule">
-      <h2>Upcoming sessions</h2>
-      <p class="note">Dates, speakers, and locations are being finalized. This section is a placeholder—share the details and I'll fill in the table.</p>
-      <div class="table-wrap">
-        <table>
-          <thead>
-            <tr><th scope="col">Date</th><th scope="col">Topic</th><th scope="col">Location / Format</th></tr>
-          </thead>
-          <tbody>
-            <tr><td><span class="day">TBD</span></td><td class="tbd">Session topic</td><td class="tbd">In person / Zoom</td></tr>
-            <tr><td><span class="day">TBD</span></td><td class="tbd">Session topic</td><td class="tbd">In person / Zoom</td></tr>
-            <tr><td><span class="day">TBD</span></td><td class="tbd">Session topic</td><td class="tbd">In person / Zoom</td></tr>
-          </tbody>
-        </table>
+      <div class="wrap">
+        <p class="section-eyebrow">Mark your calendar</p>
+        <h2>Upcoming Sessions</h2>
+        <p class="note">Dates, speakers, and locations are being finalized. This is a placeholder—send the details and I'll fill in the schedule.</p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th scope="col">Date</th><th scope="col">Topic</th><th scope="col">Location / Format</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><span class="day">TBD</span></td><td class="tbd">Session topic</td><td class="tbd">In person / Zoom</td></tr>
+              <tr><td><span class="day">TBD</span></td><td class="tbd">Session topic</td><td class="tbd">In person / Zoom</td></tr>
+              <tr><td><span class="day">TBD</span></td><td class="tbd">Session topic</td><td class="tbd">In person / Zoom</td></tr>
+            </tbody>
+          </table>
+        </div>
       </div>
     </section>
 
     <section id="join">
-      <h2>How to join</h2>
-      <p class="tbd">Add a registration link, Zoom link, or RSVP instructions here.</p>
+      <div class="wrap">
+        <p class="section-eyebrow">Take part</p>
+        <h2>How to Join</h2>
+        <p class="tbd">Add a registration link, Zoom link, or RSVP instructions here.</p>
+        <a class="btn btn-primary" href="january.html">Back to Five Days in January</a>
+      </div>
     </section>
-
-    <div class="back">
-      <a href="january.html">← Back to Five Days in January</a>
-    </div>
   </main>
-</div>
+
+  <footer><div class="wrap">AI @ UVA · University of Virginia &nbsp;·&nbsp; Questions? <a href="mailto:rtw2n@virginia.edu">rtw2n@virginia.edu</a></div></footer>
 </body>
 </html>

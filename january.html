@@ -3,190 +3,219 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Five Days in January — UVA ChatGPT Edu</title>
+<title>Five Days in January — AI @ UVA</title>
 <meta name="description" content="Getting ready and the January 11–15 schedule for UVA faculty and staff as ChatGPT Edu access begins.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&family=Libre+Franklin:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
   :root {
-    --uva-blue: #232D4B; --uva-orange: #E57200; --uva-orange-25: #F9DCBF; --uva-blue-25: #C8CBD2;
-    --bg: #ffffff; --ink: #1a1f33; --muted: #5b6070; --rule: #dfe2e8; --band: #f3f4f7;
-    --rail-bg: #232D4B; --rail-ink: #ffffff; --rail-muted: #C8CBD2; --rail-hover: rgba(255,255,255,.08); --rail-active: rgba(255,255,255,.12);
-    --th-bg: #232D4B; --th-ink: #ffffff; --link: #232D4B; --heading: #232D4B; --mark: #F9DCBF;
+    --blue: #232D4B; --blue2: #284374; --orange: #E57200; --sky: #cfe2f2; --sky-soft: #e8f1fa;
+    --bg: #ffffff; --ink: #1a1f2e; --muted: #5b6070; --rule: #e1e4ea; --band: #f4f6f9;
+    --serif: 'Libre Caslon Text', Georgia, 'Times New Roman', serif;
+    --sans: 'Libre Franklin', Helvetica, Arial, sans-serif;
   }
   @media (prefers-color-scheme: dark) {
     :root:not([data-theme="light"]) {
       --bg: #12151f; --ink: #e7e9ef; --muted: #a3a8b8; --rule: #2c3244; --band: #191d2a;
-      --rail-bg: #0d101a; --rail-ink: #f0f2f7; --rail-muted: #8e94a8; --rail-hover: rgba(255,255,255,.06); --rail-active: rgba(255,255,255,.1);
-      --th-bg: #2b3555; --th-ink: #ffffff; --link: #9fb3ff; --heading: #c9d3ff; --mark: #5a3a12;
+      --blue: #c9d3ff; --blue2: #9fb3ff; --sky: #24364d; --sky-soft: #16202e;
     }
   }
   :root[data-theme="dark"] {
     --bg: #12151f; --ink: #e7e9ef; --muted: #a3a8b8; --rule: #2c3244; --band: #191d2a;
-    --rail-bg: #0d101a; --rail-ink: #f0f2f7; --rail-muted: #8e94a8; --rail-hover: rgba(255,255,255,.06); --rail-active: rgba(255,255,255,.1);
-    --th-bg: #2b3555; --th-ink: #ffffff; --link: #9fb3ff; --heading: #c9d3ff; --mark: #5a3a12;
+    --blue: #c9d3ff; --blue2: #9fb3ff; --sky: #24364d; --sky-soft: #16202e;
   }
   * { box-sizing: border-box; }
-  html { font-size: 17px; scroll-behavior: smooth; }
-  body { margin: 0; font-family: 'Libre Franklin', Helvetica, Arial, sans-serif; color: var(--ink); background: var(--bg); line-height: 1.55; }
-  a { color: var(--link); }
-  .frame { display: grid; grid-template-columns: 272px 1fr; min-height: 100vh; }
-  .rail { background: var(--rail-bg); color: var(--rail-ink); padding: 1.75rem 1.25rem; position: sticky; top: 0; height: 100vh; overflow-y: auto; }
-  .rail .kicker { font-size: .72rem; letter-spacing: .08em; text-transform: uppercase; color: var(--rail-muted); margin: 0 0 .4rem; }
-  .rail h1 { font-size: 1.15rem; font-weight: 800; line-height: 1.25; margin: 0 0 .35rem; }
-  .rail .meta { font-size: .78rem; color: var(--rail-muted); margin-bottom: 1.5rem; }
-  .rail nav { display: flex; flex-direction: column; gap: .1rem; }
-  .rail nav a { display: block; padding: .5rem .7rem; border-radius: 4px; font-size: .93rem; font-weight: 600; color: var(--rail-ink); text-decoration: none; border-left: 3px solid transparent; }
-  .rail nav a:hover { background: var(--rail-hover); }
-  .rail nav a:focus-visible { outline: 2px solid var(--uva-orange); outline-offset: 2px; }
-  .rail nav a.current { border-left-color: var(--uva-orange); background: var(--rail-active); }
-  .rail nav .group { font-size: .72rem; letter-spacing: .08em; text-transform: uppercase; color: var(--rail-muted); margin: 1rem 0 .25rem .75rem; }
-  .rail nav .group:first-child { margin-top: .4rem; }
-  main { padding: 2.25rem 3rem 5rem; max-width: 920px; }
-  main h2 { font-size: 1.55rem; font-weight: 800; color: var(--heading); margin: 2.4rem 0 .7rem; line-height: 1.2; scroll-margin-top: 1rem; }
-  main section:first-of-type h2 { margin-top: 0; }
-  main h3 { font-size: 1.08rem; font-weight: 700; color: var(--heading); margin: 1.5rem 0 .4rem; }
-  main p { max-width: 70ch; }
-  main table { border-collapse: collapse; width: 100%; margin: .8rem 0 1.4rem; font-size: .92rem; }
-  main th { text-align: left; background: var(--th-bg); color: var(--th-ink); padding: .55rem .65rem; font-weight: 600; vertical-align: top; }
-  main td { padding: .55rem .65rem; border-bottom: 1px solid var(--rule); vertical-align: top; }
-  main tr:nth-child(even) td { background: var(--band); }
-  main td .day { font-weight: 700; color: var(--heading); white-space: nowrap; }
-  .table-wrap { overflow-x: auto; }
-  main ul { padding-left: 1.2rem; }
-  main li { margin: .3rem 0; max-width: 72ch; }
-  .lede { font-size: 1.08rem; line-height: 1.6; max-width: 68ch; margin: 0 0 1.4rem; }
-  .note { border-left: 3px solid var(--uva-orange); background: var(--band); padding: .6rem .9rem; margin: 0 0 1.2rem; font-size: .95rem; max-width: 70ch; }
-  .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: .9rem; margin: .6rem 0 1.5rem; }
-  .card { border: 1px solid var(--rule); border-top: 3px solid var(--uva-orange); border-radius: 6px; background: var(--band); padding: 1rem 1.1rem; }
-  .card h3 { margin: 0 0 .4rem; font-size: 1.02rem; }
-  .card p { font-size: .9rem; color: var(--muted); margin: 0; max-width: none; }
-  .card .seq { font-size: .78rem; letter-spacing: .06em; text-transform: uppercase; color: var(--uva-orange); font-weight: 700; display: block; margin-bottom: .3rem; }
-  .cta { display: inline-block; margin: .4rem 0 .4rem; padding: .7rem 1.4rem; border-radius: 5px; background: var(--uva-orange); color: #fff; font-weight: 700; text-decoration: none; }
-  .cta:hover { background: #c96200; }
-  .cta:focus-visible { outline: 2px solid var(--uva-blue); outline-offset: 2px; }
-  .register { border: 1px solid var(--rule); border-radius: 8px; background: var(--band); padding: 1.3rem 1.4rem; margin: 1rem 0 1.5rem; }
-  .register p { margin: 0 0 .6rem; }
-  .next { border-top: 1px solid var(--rule); margin-top: 2.5rem; padding-top: 1.4rem; }
-  .next a { font-weight: 700; font-size: 1.05rem; }
-  .next .sub { display: block; color: var(--muted); font-size: .9rem; font-weight: 400; margin-top: .2rem; max-width: 60ch; }
-  @media (max-width: 820px) {
-    .frame { grid-template-columns: 1fr; }
-    .rail { position: static; height: auto; padding: 1.1rem 1rem; }
-    .rail nav { flex-direction: row; overflow-x: auto; gap: .3rem; padding-bottom: .25rem; }
-    .rail nav .group { display: none; }
-    .rail nav a { white-space: nowrap; border-left: 0; border-bottom: 3px solid transparent; }
-    .rail nav a.current { border-bottom-color: var(--uva-orange); }
-    main { padding: 1.4rem 1.1rem 4rem; }
-    html { font-size: 16px; }
+  html { font-size: 18px; scroll-behavior: smooth; }
+  body { margin: 0; font-family: var(--sans); color: var(--ink); background: var(--bg); line-height: 1.6; }
+  a { color: var(--blue2); }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 1.5rem; }
+
+  /* top bar */
+  .uvabar { background: var(--blue); color: #fff; }
+  .uvabar .wrap { display: flex; align-items: center; gap: .6rem; height: 54px; }
+  .uvabar .rotunda { width: 26px; height: 26px; flex: none; }
+  .uvabar .uva { font-family: var(--serif); font-size: 1.02rem; letter-spacing: .01em; }
+  .uvabar .uva b { font-weight: 700; } .uvabar .uva i { font-style: italic; font-weight: 400; }
+  .sitebar { border-bottom: 1px solid var(--rule); }
+  .sitebar .wrap { display: flex; align-items: center; height: 68px; }
+  .sitebar .brand { font-weight: 800; font-size: 1.4rem; color: var(--blue); letter-spacing: .01em; }
+
+  /* hero */
+  .hero { position: relative; background: var(--blue); color: #fff; overflow: hidden; }
+  .hero::after { content: ""; position: absolute; top: 0; right: 0; bottom: 0; width: 46%;
+    background: linear-gradient(135deg, var(--blue2) 0%, #35507f 60%, #4a6aa5 100%);
+    clip-path: polygon(38% 0, 100% 0, 100% 100%, 0 100%); opacity: .55; }
+  .hero .wrap { position: relative; z-index: 1; padding: 3.2rem 1.5rem 3.4rem; }
+  .eyebrow { font-family: var(--sans); text-transform: uppercase; letter-spacing: .14em; font-size: .78rem; font-weight: 600; color: var(--sky); margin: 0 0 .7rem; }
+  .hero h1 { font-family: var(--serif); font-weight: 400; font-size: clamp(2.6rem, 6vw, 3.8rem); line-height: 1.04; margin: 0 0 .5rem; color: #fff; letter-spacing: -.01em; }
+  .hero .tag { font-size: 1.15rem; color: #e7edf5; margin: 0; max-width: 40ch; }
+
+  /* sections */
+  section { padding: 3rem 0; border-bottom: 1px solid var(--rule); }
+  section:last-of-type { border-bottom: 0; }
+  h2 { font-family: var(--serif); font-weight: 400; font-size: clamp(1.9rem, 4vw, 2.5rem); color: var(--blue); margin: 0 0 1rem; line-height: 1.1; }
+  .section-eyebrow { text-transform: uppercase; letter-spacing: .14em; font-size: .76rem; font-weight: 600; color: var(--orange); margin: 0 0 .5rem; }
+  h3 { font-family: var(--sans); font-weight: 700; font-size: 1.15rem; color: var(--blue); margin: 1.4rem 0 .4rem; }
+  p { max-width: 68ch; }
+  .lede { font-size: 1.12rem; max-width: 60ch; }
+
+  /* pathway cards */
+  .pathways { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 1.1rem; margin-top: 1.6rem; }
+  .pw { border: 1px solid var(--rule); border-top: 4px solid var(--orange); border-radius: 8px; padding: 1.3rem 1.3rem 1.4rem; background: var(--band); }
+  .pw .name { font-weight: 700; text-transform: uppercase; letter-spacing: .06em; font-size: 1rem; color: var(--blue); margin: 0 0 .5rem; }
+  .pw p { font-size: .96rem; color: var(--muted); margin: 0; max-width: none; }
+
+  /* CTA band */
+  .cta-band { background: var(--sky-soft); border: 0; text-align: center; }
+  .cta-band h2 { margin-bottom: .4rem; }
+  .cta-band p { margin: 0 auto 1.4rem; }
+  .btn { display: inline-block; font-weight: 600; font-size: 1.02rem; text-decoration: none; border-radius: 30px; padding: .7rem 1.9rem; cursor: pointer; }
+  .btn-primary { background: var(--orange); color: #fff; }
+  .btn-primary:hover { background: #c96200; }
+  .btn-outline { background: transparent; color: #fff; border: 2px solid #fff; }
+  .btn-outline:hover { background: rgba(255,255,255,.14); }
+  .btn:focus-visible { outline: 3px solid var(--orange); outline-offset: 3px; }
+  .hero .btn { margin-top: 1.5rem; }
+
+  /* timeline */
+  .timeline { list-style: none; padding: 0; margin: 1.4rem 0 0; max-width: 56ch; }
+  .timeline li { display: grid; grid-template-columns: 170px 1fr; gap: 1rem; padding: .8rem 0; border-top: 1px solid var(--rule); }
+  .timeline li:first-child { border-top: 0; }
+  .timeline .date { font-weight: 700; color: var(--orange); font-size: .95rem; }
+  .timeline .what { color: var(--ink); }
+
+  /* schedule table */
+  .table-wrap { overflow-x: auto; margin-top: 1.4rem; }
+  table { border-collapse: collapse; width: 100%; font-size: .96rem; }
+  thead th { text-align: left; background: var(--blue); color: #fff; padding: .7rem .8rem; font-weight: 600; vertical-align: top; }
+  td { padding: .7rem .8rem; border-bottom: 1px solid var(--rule); vertical-align: top; }
+  tbody tr:nth-child(even) td { background: var(--band); }
+  td .day { font-weight: 700; color: var(--blue); white-space: nowrap; }
+  .note { border-left: 4px solid var(--orange); background: var(--band); padding: .7rem 1rem; margin: 1.2rem 0 0; font-size: .98rem; max-width: 66ch; }
+  ul.plain { padding-left: 1.2rem; }
+  ul.plain li { margin: .45rem 0; max-width: 70ch; }
+
+  /* townhall teaser */
+  .teaser { display: grid; grid-template-columns: 1fr; gap: .4rem; }
+  .teaser .kick { font-family: var(--sans); text-transform: uppercase; letter-spacing: .1em; font-size: 1.05rem; font-weight: 600; color: var(--blue); }
+  .teaser a.more { display: inline-block; margin-top: 1rem; font-weight: 700; }
+
+  footer { background: var(--blue); color: #c8cdd9; font-size: .88rem; padding: 2rem 0; }
+  footer a { color: #fff; }
+
+  @media (max-width: 680px) {
+    html { font-size: 17px; }
+    .timeline li { grid-template-columns: 1fr; gap: .1rem; }
+    .hero::after { width: 60%; opacity: .4; }
   }
 </style>
 </head>
 <body>
-<div class="frame">
-  <aside class="rail">
-    <p class="kicker">University of Virginia</p>
-    <h1>Five Days in January</h1>
-    <div class="meta">UVA ChatGPT Edu · January 11–15</div>
-    <nav aria-label="On this page">
-      <div class="group">On this page</div>
-      <a href="#getting-ready" class="current">Getting ready</a>
-      <a href="#schedule">Schedule, Jan 11–15</a>
-      <a href="#live-classes">Live classes coming soon</a>
-      <a href="#pathways">Choose your pathway</a>
-      <a href="#register">Register</a>
-      <div class="group">Keep going</div>
-      <a href="townhalls.html">AI and the Academical Village</a>
-    </nav>
-  </aside>
+  <div class="uvabar"><div class="wrap">
+    <svg class="rotunda" viewBox="0 0 24 24" aria-hidden="true" fill="#E57200"><path d="M12 2L3 7v1h18V7L12 2zm-7 8v7H4v2h16v-2h-1v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z"/></svg>
+    <span class="uva"><b>UNIVERSITY</b> <i>of</i> <b>VIRGINIA</b></span>
+  </div></div>
+  <div class="sitebar"><div class="wrap"><span class="brand">AI @ UVA</span></div></div>
+
+  <header class="hero">
+    <div class="wrap">
+      <p class="eyebrow">Learning Opportunity</p>
+      <h1>Five Days in January</h1>
+      <p class="tag">Come as you are. Leave knowing more.</p>
+      <a class="btn btn-outline" href="#register">Register Now</a>
+    </div>
+  </header>
 
   <main>
+    <section id="pathways">
+      <div class="wrap">
+        <p class="section-eyebrow">Plan your week</p>
+        <h2>Choose Your Pathway</h2>
+        <p class="lede">Choose a pathway—or register for individual sessions. Pathways pair live workshops with optional follow-up materials sent by email. You can change your plan or attend without choosing a pathway.</p>
+        <div class="pathways">
+          <div class="pw">
+            <p class="name">Explorer · Teaching</p>
+            <p>Start with ChatGPT 101 on Tuesday, then join Teaching with ChatGPT on Thursday. Bring an assignment you want to revisit. During the week of January 18, continue at your own pace with curated content sent to you and the College Educator plugin module overview.</p>
+          </div>
+          <div class="pw">
+            <p class="name">Explorer · Research</p>
+            <p>New to ChatGPT? Start with Tuesday's ChatGPT 101. If you know the basics, begin with Wednesday's ChatGPT 201 for research. Afterward, continue at your own pace with curated content on research writing and analysis without code. If you work with data, choose Data Analytics + Codex.</p>
+          </div>
+          <div class="pw">
+            <p class="name">Informed Non-Use</p>
+            <p>Join Teaching with ChatGPT on Thursday to see what the tool can do and where it falls short. Use what you observe to decide which work students should do independently and how you will explain that choice. The town halls are open to faculty on this pathway.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="register" class="cta-band">
+      <div class="wrap">
+        <p class="section-eyebrow">Reserve your spot</p>
+        <h2>Register Now</h2>
+        <p>Choose your pathway and the sessions you plan to attend.</p>
+        <a class="btn btn-primary" href="https://forms.cloud.microsoft/r/YqTZvW81yP" target="_blank" rel="noopener">Register Now</a>
+      </div>
+    </section>
+
     <section id="getting-ready">
-      <h2>Getting ready</h2>
-      <p class="lede">Student, staff, and faculty access to UVA ChatGPT Edu begins January 5. To join a hands-on session, activate your account and complete any preparation listed for your session. You can attend the informed non-use activities without an account.</p>
+      <div class="wrap">
+        <p class="section-eyebrow">Before you begin</p>
+        <h2>Getting Ready</h2>
+        <p class="lede">Student, staff, and faculty access to UVA ChatGPT Edu begins January 5. To participate in hands-on sessions, activate your account and complete any preparation listed for your session. You can attend the Informed Non-Use activities without an account.</p>
+        <ul class="timeline">
+          <li><span class="date">December 1, 2026</span><span class="what">Registration opens</span></li>
+          <li><span class="date">January 5, 2027</span><span class="what">Access to UVA ChatGPT Edu begins for students, staff, and faculty</span></li>
+          <li><span class="date">January 11, 2027</span><span class="what">Account Setup Clinic and office hours</span></li>
+        </ul>
+      </div>
     </section>
 
     <section id="schedule">
-      <h2>Schedule for January 11–15</h2>
-      <p class="note">Each workshop below meets twice on the date listed. Choose one session: <strong>noon–1 p.m. in person</strong> or <strong>1:30–2:30 p.m. on Zoom</strong>. All times are Eastern.</p>
-      <div class="table-wrap">
-        <table>
-          <thead>
-            <tr><th scope="col">Date</th><th scope="col">Workshop</th><th scope="col">What you'll do</th></tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td><span class="day">Mon, Jan 11</span></td>
-              <td>Account setup office hours</td>
-              <td>Drop in for help activating your UVA ChatGPT Edu account and meet your school's AI Guide.</td>
-            </tr>
-            <tr>
-              <td><span class="day">Tue, Jan 12</span></td>
-              <td>ChatGPT 101 for all faculty / staff</td>
-              <td>Start with a question from your own work. Try a prompt, ask a follow-up question, and check the answer.</td>
-            </tr>
-            <tr>
-              <td><span class="day">Wed, Jan 13</span></td>
-              <td>ChatGPT 201 for researchers</td>
-              <td>Explore how you might use ChatGPT in your research. Get an introduction to Codex, the application programming interface (API), and how the Model Context Protocol (MCP) connects AI tools to other software.</td>
-            </tr>
-            <tr>
-              <td><span class="day">Thu, Jan 14</span></td>
-              <td>Teaching with ChatGPT</td>
-              <td>See how ChatGPT responds to an assignment. Consider what you want students to practice and how to explain when they may use AI.</td>
-            </tr>
-            <tr>
-              <td><span class="day">Fri, Jan 15</span></td>
-              <td>Ask Us Anything About AI in Teaching and Learning</td>
-              <td>Join colleagues from UVA's Center for Teaching Excellence and UVA AI Guides for two classroom examples, followed by an open Q&amp;A. Bring an assignment you're working on or a question about when AI can help students learn and when it makes sense to ask them to work without it.</td>
-            </tr>
-          </tbody>
-        </table>
+      <div class="wrap">
+        <p class="section-eyebrow">January 11–15</p>
+        <h2>The Week at a Glance</h2>
+        <p class="note">Each workshop below meets twice on the date listed. Choose one session: <strong>noon–1 p.m. in person</strong> or <strong>1:30–2:30 p.m. on Zoom</strong>. All times are Eastern.</p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th scope="col">Date</th><th scope="col">Workshop</th><th scope="col">What you'll do</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><span class="day">Mon, Jan 11</span></td><td>Account setup office hours</td><td>Drop in for help activating your UVA ChatGPT Edu account and meet your school's AI Guide.</td></tr>
+              <tr><td><span class="day">Tue, Jan 12</span></td><td>ChatGPT 101 for all faculty / staff</td><td>Start with a question from your own work. Try a prompt, ask a follow-up question, and check the answer.</td></tr>
+              <tr><td><span class="day">Wed, Jan 13</span></td><td>ChatGPT 201 for researchers</td><td>Explore how you might use ChatGPT in your research. Get an introduction to Codex, the application programming interface (API), and how the Model Context Protocol (MCP) connects AI tools to other software.</td></tr>
+              <tr><td><span class="day">Thu, Jan 14</span></td><td>Teaching with ChatGPT</td><td>See how ChatGPT responds to an assignment. Consider what you want students to practice and how to explain when they may use AI.</td></tr>
+              <tr><td><span class="day">Fri, Jan 15</span></td><td>Ask Us Anything About AI in Teaching and Learning</td><td>Join colleagues from UVA's Center for Teaching Excellence and UVA AI Guides for two classroom examples, followed by an open Q&amp;A. Bring an assignment you're working on or a question about when AI can help students learn and when it makes sense to ask them to work without it.</td></tr>
+            </tbody>
+          </table>
+        </div>
       </div>
     </section>
 
     <section id="live-classes">
-      <h2>Live classes coming soon</h2>
-      <ul>
-        <li><strong>ChatGPT Rosalind:</strong> Explore how AI can support bioscience research, from working with scientific literature to developing and investigating research questions.</li>
-        <li><strong>ChatGPT for Finance:</strong> Explore applications of ChatGPT in finance. It may be useful for students, UVA staff working in finance, and faculty who teach finance.</li>
-        <li><strong>College Educator plugin:</strong> Explore ways ChatGPT can support college teaching, including developing lesson plans, activities, assignments, and student handouts using course materials and context.</li>
-      </ul>
-    </section>
-
-    <section id="pathways">
-      <h2>Choose your pathway</h2>
-      <p>Choose a pathway—or register for individual sessions. Pathways pair live workshops with optional follow-up materials sent by email. You can change your plan or attend without choosing a pathway.</p>
-      <div class="cards">
-        <div class="card">
-          <h3><span class="seq">Explorer · Teaching</span>Explorer pathway for teaching</h3>
-          <p>Start with ChatGPT 101 on Tuesday, then join Teaching with ChatGPT on Thursday. Bring an assignment you want to revisit. During the week of January 18, continue at your own pace with curated content sent to you and the College Educator plugin module overview.</p>
-        </div>
-        <div class="card">
-          <h3><span class="seq">Explorer · Research</span>Explorer pathway for research</h3>
-          <p>New to ChatGPT? Start with Tuesday's ChatGPT 101. If you know the basics, begin with Wednesday's ChatGPT 201 for research. Afterward, continue at your own pace with curated content sent to you on research writing and analysis without code. If you work with data, choose Data Analytics + Codex.</p>
-        </div>
-        <div class="card">
-          <h3><span class="seq">Informed non-use</span>Informed non-use pathway</h3>
-          <p>Join Teaching with ChatGPT on Thursday to see what the tool can do and where it falls short. Use what you observe to decide which work students should do independently and how you will explain that choice. The town halls are open to faculty on this pathway.</p>
-        </div>
+      <div class="wrap">
+        <p class="section-eyebrow">On the horizon</p>
+        <h2>Live Classes Coming Soon</h2>
+        <ul class="plain">
+          <li><strong>ChatGPT Rosalind:</strong> Explore how AI can support bioscience research, from working with scientific literature to developing and investigating research questions.</li>
+          <li><strong>ChatGPT for Finance:</strong> Explore applications of ChatGPT in finance. It may be useful for students, UVA staff working in finance, and faculty who teach finance.</li>
+          <li><strong>College Educator plugin:</strong> Explore ways ChatGPT can support college teaching, including developing lesson plans, activities, assignments, and student handouts using course materials and context.</li>
+        </ul>
       </div>
     </section>
 
-    <section id="register">
-      <h2>Register</h2>
-      <div class="register">
-        <p>To choose your pathway and the sessions you plan to attend, register with the Five Days in January form.</p>
-        <a class="cta" href="https://forms.cloud.microsoft/r/YqTZvW81yP" target="_blank" rel="noopener">Five Days in January: Registration</a>
+    <section id="townhalls">
+      <div class="wrap teaser">
+        <p class="section-eyebrow">Engage in conversations about AI at UVA</p>
+        <h2>AI and the Academical Village Town Halls</h2>
+        <p>The AI Town Hall series explores the hard questions AI raises—from ethics and bias to privacy, accountability, and human judgment—helping the UVA community engage with AI thoughtfully and responsibly.</p>
+        <a class="more" href="townhalls.html">Learn about the Town Halls →</a>
       </div>
     </section>
-
-    <div class="next">
-      <a href="townhalls.html">Join the conversation: AI and the Academical Village Townhalls →</a>
-      <span class="sub">Open forums on AI at UVA — open to faculty on every pathway, including informed non-use.</span>
-    </div>
   </main>
-</div>
+
+  <footer><div class="wrap">AI @ UVA · University of Virginia &nbsp;·&nbsp; Questions? <a href="mailto:rtw2n@virginia.edu">rtw2n@virginia.edu</a></div></footer>
 </body>
 </html>
